@@ -44,8 +44,15 @@ Submitted: ${new Date().toISOString()}
         });
       }
 
-      // Also log for debugging
-      console.log('Form submission:', emailBody);
+      // Log for debugging (redacted PII)
+      console.log('Form submission received', {
+        name: data.name ? '[REDACTED]' : 'missing',
+        email: data.email ? '[REDACTED]' : 'missing',
+        area: data.area,
+        hasMessage: !!data.message,
+        nda: !!data.nda,
+        timestamp: new Date().toISOString()
+      });
 
       // Redirect to thanks page
       return Response.redirect('https://veridocmedical.com/thanks', 302);
