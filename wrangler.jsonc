@@ -1,0 +1,11 @@
+{
+  "name": "veridoc-medical",
+  "main": "src/form-handler.js",
+  "compatibility_date": "2026-12-18",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." },
+  "vars": { "TO_EMAIL": "projects@veridocmedical.com" },
+  "routes": [
+    { "pattern": "veridocmedical.com/api/contact", "zone_name": "veridocmedical.com" }
+  ]
+}
