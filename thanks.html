@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veridoc Clinical Writing Enterprises — Thank you for your inquiry.">
+  <title>Thank You — Veridoc Clinical Writing Enterprises</title>
+  <meta name="theme-color" content="#1a3c4a">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="styles.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="main" role="main" style="padding: 4rem 1rem;">
+    <div class="container" style="max-width: 600px; margin: 0 auto; text-align: center;">
+      <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: #2a7f8e; margin-bottom: 1.5rem;" aria-hidden="true">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+        <polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+      <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Thank You</h1>
+      <p style="font-size: 1.25rem; color: var(--color-muted); margin-bottom: 2rem;">
+        Your inquiry has been received. We'll respond within 24 hours.
+      </p>
+      <p style="color: var(--color-muted); margin-bottom: 2.5rem;">
+        Reference: <strong>VER-<span id="year"></span>-<span id="random"></span></strong>
+      </p>
+      <a href="/" class="btn btn--primary btn--large" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        Back to Veridoc
+      </a>
+    </div>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 VERIDOC CLINICAL WRITING ENTERPRISES<br>Rivers, Nigeria. | Regulatory Experts.</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('random').textContent = String(Math.floor(Math.random() * 999) + 1).padStart(3, '0');
+  </script>
+</body>
+</html>
